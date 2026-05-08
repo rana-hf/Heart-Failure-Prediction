@@ -22,8 +22,7 @@ st.write("Predict heart disease risk using Machine Learning")
 # ==============================
 # load data
 
-df = pd.read_csv(r"I:\الفرقة التالتة\الترم التاني\Machine learning\Heart failure prediction\heart.csv")
-
+df = pd.read_csv("heart.csv")
 df = pd.get_dummies(df, columns=['Sex', 'ChestPainType', 'RestingECG', 'ExerciseAngina', 'ST_Slope'])
 
 
